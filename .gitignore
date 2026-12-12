@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large datasets & saved models (adjust if you want small CSVs uploaded)
+*.csv
+*.parquet
+*.pkl
+*.joblib
+data/
+
+# Environment variables & OS files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
